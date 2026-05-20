@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+
+    <mxCell id="page-bg" value="" style="rounded=0;fillColor=#f2f4f7;strokeColor=none;" vertex="1" parent="1">
+      <mxGeometry x="60" y="40" width="1060" height="1300" as="geometry" />
+    </mxCell>
+
+    <mxCell id="screen-id" value="US10103  報告投稿フォーム" style="text;fontSize=13;fontStyle=1;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="70" y="48" width="300" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="header" value="ドタキャン共有アプリ" style="rounded=0;fillColor=#1565c0;strokeColor=none;fontColor=#ffffff;fontSize=15;fontStyle=1;align=left;" vertex="1" parent="1">
+      <mxGeometry x="60" y="40" width="1060" height="50" as="geometry" />
+    </mxCell>
+
+    <mxCell id="back-link" value="← キャンセル" style="text;fontColor=#1565c0;fontStyle=4;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="120" y="110" width="120" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="page-title" value="ドタキャン報告を投稿する" style="text;fontSize=20;fontStyle=1;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="120" y="140" width="400" height="30" as="geometry" />
+    </mxCell>
+
+    <mxCell id="card" value="" style="rounded=1;arcSize=3;shadow=1;fillColor=#ffffff;strokeColor=#d0d0d0;" vertex="1" parent="1">
+      <mxGeometry x="280" y="185" width="500" height="1070" as="geometry" />
+    </mxCell>
+
+    <mxCell id="sec1-label" value="── 対象者 ──────────────────────" style="text;fontSize=13;fontStyle=1;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="305" y="205" width="450" height="24" as="geometry" />
+    </mxCell>
+
+    <mxCell id="label-search" value="対象者を検索" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="305" y="237" width="200" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="input-search" value="" style="rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#bdbdbd;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="305" y="259" width="360" height="38" as="geometry" />
+    </mxCell>
+
+    <mxCell id="btn-search" value="検索" style="rounded=1;arcSize=50;fillColor=#1565c0;strokeColor=#0d47a1;fontColor=#ffffff;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+      <mxGeometry x="675" y="259" width="80" height="38" as="geometry" />
+    </mxCell>
+
+    <mxCell id="radio-target" value="検索結果から選択 ▼&#xa;○ 山田太郎（@yamada_music / Twitter）&#xa;○ 鈴木花子（@hana_drum / Instagram）" style="rounded=0;fillColor=#f9f9f9;strokeColor=#e0e0e0;fontSize=12;align=left;" vertex="1" parent="1">
+      <mxGeometry x="305" y="311" width="450" height="70" as="geometry" />
+    </mxCell>
+
+    <mxCell id="new-target-label" value="対象者が見つからない場合" style="text;fontSize=12;fontStyle=1;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="305" y="397" width="280" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="new-target-panel" value="" style="rounded=1;arcSize=3;fillColor=#f9f9f9;strokeColor=#bdbdbd;strokeDashArray=6 3;" vertex="1" parent="1">
+      <mxGeometry x="305" y="427" width="450" height="300" as="geometry" />
+    </mxCell>
+
+    <mxCell id="label-tname" value="活動名 *" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="320" y="437" width="420" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="input-tname" value="" style="rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#bdbdbd;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="320" y="459" width="420" height="38" as="geometry" />
+    </mxCell>
+
+    <mxCell id="label-tsns" value="SNSアカウント *" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="320" y="511" width="420" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="input-tsns" value="" style="rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#bdbdbd;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="320" y="533" width="420" height="38" as="geometry" />
+    </mxCell>
+
+    <mxCell id="label-tplatform" value="SNSプラットフォーム *" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="320" y="585" width="420" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="select-tplatform" value="Twitter ▼" style="rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#bdbdbd;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="320" y="607" width="200" height="38" as="geometry" />
+    </mxCell>
+
+    <mxCell id="label-tarea" value="活動地域（任意）" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="320" y="659" width="200" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="input-tarea" value="" style="rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#bdbdbd;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="320" y="681" width="200" height="30" as="geometry" />
+    </mxCell>
+
+    <mxCell id="label-tins" value="担当楽器（任意）" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="540" y="659" width="200" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="input-tins" value="" style="rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#bdbdbd;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="540" y="681" width="180" height="30" as="geometry" />
+    </mxCell>
+
+    <mxCell id="sec2-label" value="── 報告内容 ──────────────────────" style="text;fontSize=13;fontStyle=1;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="305" y="745" width="450" height="24" as="geometry" />
+    </mxCell>
+
+    <mxCell id="label-date" value="ドタキャン発生日 *" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="305" y="777" width="420" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="input-date" value="2026-03-10" style="rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#bdbdbd;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="305" y="799" width="200" height="38" as="geometry" />
+    </mxCell>
+
+    <mxCell id="label-notice" value="事前通知のタイミング *" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="305" y="851" width="420" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="radio-notice" value="○ 連絡なし　　○ _____ 時間前" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="305" y="873" width="350" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="label-detail" value="状況詳細 *（最大2000文字）" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="305" y="909" width="420" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="textarea-detail" value="" style="rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#bdbdbd;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="305" y="931" width="450" height="80" as="geometry" />
+    </mxCell>
+
+    <mxCell id="check-anon" value="□  報告者名を匿名にする" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="305" y="1025" width="280" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="error-area" value="※ 30日以内に同じ対象者への報告があります" style="rounded=0;fillColor=#fff3f3;strokeColor=#ef9a9a;fontColor=#e53935;fontSize=11;align=left;" vertex="1" parent="1">
+      <mxGeometry x="305" y="1057" width="450" height="30" as="geometry" />
+    </mxCell>
+
+    <mxCell id="btn-submit" value="投稿する" style="rounded=1;arcSize=50;fillColor=#1565c0;strokeColor=#0d47a1;fontColor=#ffffff;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+      <mxGeometry x="305" y="1095" width="450" height="46" as="geometry" />
+    </mxCell>
+
+    <mxCell id="link-cancel" value="キャンセル" style="text;fontColor=#1565c0;align=center;fontStyle=4;strokeColor=none;fillColor=none;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="305" y="1149" width="450" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="anno-submit" value="投稿成功 → 対象者詳細（US10102）" style="rounded=1;fillColor=#e8f5e9;strokeColor=#81c784;fontColor=#2e7d32;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="820" y="1095" width="220" height="46" as="geometry" />
+    </mxCell>
+
+    <mxCell id="arrow-submit" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=open;endFill=0;" edge="1" source="btn-submit" target="anno-submit" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <mxCell id="anno-cancel" value="キャンセル → ホーム（US10101）" style="rounded=1;fillColor=#e8f5e9;strokeColor=#81c784;fontColor=#2e7d32;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="820" y="1149" width="220" height="26" as="geometry" />
+    </mxCell>
+
+    <mxCell id="arrow-cancel" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=open;endFill=0;" edge="1" source="link-cancel" target="anno-cancel" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+  </root>
+</mxGraphModel>

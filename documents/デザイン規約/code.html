@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ja"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Zen Architect Admin - Report Management</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#e3e2e6",
+                        "secondary": "#545f72",
+                        "tertiary-fixed-dim": "#f2bc82",
+                        "background": "#faf9fd",
+                        "surface-container-low": "#f4f3f7",
+                        "tertiary-fixed": "#ffddba",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#c4c6cf",
+                        "on-surface": "#1a1c1e",
+                        "inverse-surface": "#2f3033",
+                        "on-surface-variant": "#43474e",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#2b1700",
+                        "on-primary-fixed-variant": "#2d476f",
+                        "tertiary-container": "#4f2e00",
+                        "primary-fixed-dim": "#adc7f7",
+                        "tertiary": "#321b00",
+                        "surface-bright": "#faf9fd",
+                        "on-secondary-fixed-variant": "#3c475a",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#001b3c",
+                        "on-secondary-fixed": "#111c2c",
+                        "inverse-primary": "#adc7f7",
+                        "on-background": "#1a1c1e",
+                        "primary-fixed": "#d6e3ff",
+                        "on-tertiary-fixed-variant": "#633f0f",
+                        "secondary-container": "#d5e0f7",
+                        "primary": "#002045",
+                        "surface-dim": "#dad9dd",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#c6955e",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#455f88",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#efedf1",
+                        "on-error": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed": "#d8e3fa",
+                        "surface": "#faf9fd",
+                        "secondary-fixed-dim": "#bcc7dd",
+                        "surface-container-high": "#e9e7eb",
+                        "surface-container-highest": "#e3e2e6",
+                        "primary-container": "#1a365d",
+                        "on-primary-container": "#86a0cd",
+                        "on-secondary-container": "#586377",
+                        "outline": "#74777f",
+                        "inverse-on-surface": "#f1f0f4"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #faf9fd; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-header { background: rgba(250, 249, 253, 0.8); backdrop-filter: blur(20px); }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="text-on-surface overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 z-50 w-full glass-header shadow-sm bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-md">
+<div class="flex justify-between items-center w-full px-8 py-3">
+<div class="flex items-center gap-8">
+<span class="text-lg font-black tracking-tighter text-blue-950 dark:text-blue-100">Zen Architect 管理画面</span>
+<nav class="hidden md:flex gap-6">
+<a class="font-inter tracking-tight text-sm md:text-base text-blue-900 dark:text-blue-300 font-bold border-b-2 border-blue-900" href="#">ホーム</a>
+</nav>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-3">
+<button class="text-slate-500 dark:text-slate-400 font-medium hover:text-blue-900 text-sm">Logout</button>
+</div>
+</div>
+</div>
+</header>
+<div class="flex pt-14">
+<!-- SideNavBar -->
+<aside class="flex flex-col fixed left-0 top-0 h-full pt-20 px-4 bg-slate-100 dark:bg-slate-950 w-64 z-40">
+<div class="mb-8 px-4">
+<h2 class="text-xl font-bold text-blue-900 dark:text-blue-200">管理者コンソール</h2>
+<p class="font-inter text-xs font-semibold uppercase tracking-widest text-slate-500">システム概要</p>
+</div>
+<nav class="space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 bg-white dark:bg-slate-900 text-blue-900 dark:text-blue-200 font-bold shadow-sm rounded-l-lg transition-colors group" href="#">ホーム</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-500 hover:text-blue-800 dark:hover:text-blue-300 transition-colors group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">group</span>
+<span class="font-inter text-xs font-semibold uppercase tracking-widest">ユーザー管理</span>
+</a>
+</nav>
+</aside>
+<!-- Main Content Area -->
+<main class="ml-64 flex-1 p-8 min-h-screen">
+<div class="max-w-7xl mx-auto">
+<div class="flex justify-between items-end mb-8">
+<div>
+<nav class="text-[10px] text-on-surface-variant uppercase font-bold tracking-widest mb-2 flex items-center gap-2">
+<span>管理者</span>
+<span class="material-symbols-outlined text-[10px]">chevron_right</span>
+<span class="text-primary">報告</span>
+</nav>
+<h1 class="text-3xl font-black text-primary tracking-tighter">管理画面（報告管理）</h1>
+</div>
+</div>
+<!-- Filter Section -->
+<section class="bg-surface-container-low p-6 rounded-xl mb-8 flex flex-wrap items-end gap-6">
+<div class="flex-1 min-w-[200px]">
+<label class="block text-[10px] text-on-surface-variant font-bold uppercase mb-2">ステータス</label>
+<select class="w-full bg-surface-container-lowest border-none rounded-sm px-4 py-2 text-sm focus:ring-1 focus:ring-primary">
+<option>All</option>
+<option>Public</option>
+<option selected="">Pending</option>
+<option>Hidden</option>
+</select>
+</div>
+<div class="flex-[2] min-w-[300px]">
+<label class="block text-[10px] text-on-surface-variant font-bold uppercase mb-2">対象者名</label>
+<input class="w-full bg-surface-container-lowest border-none rounded-sm px-4 py-2 text-sm focus:ring-1 focus:ring-primary" placeholder="Search target name..." type="text"/>
+</div>
+<div class="flex-1 min-w-[200px]">
+<label class="block text-[10px] text-on-surface-variant font-bold uppercase mb-2">並び替え</label>
+<select class="w-full bg-surface-container-lowest border-none rounded-sm px-4 py-2 text-sm focus:ring-1 focus:ring-primary">
+<option>Newest</option>
+<option>Flag Count</option>
+<option>Rebuttals</option>
+</select>
+</div>
+</section>
+<!-- Report List -->
+<div class="mb-4 flex items-center justify-between">
+<h3 class="text-sm font-bold text-on-surface flex items-center gap-2">報告一覧（2件） <span class="bg-secondary/10 text-secondary text-[10px] px-2 py-0.5 rounded-full">有効表示</span></h3>
+<div class="text-[10px] text-on-surface-variant font-bold uppercase tracking-widest">Page 1 of 1</div>
+</div>
+<div class="space-y-4 mb-8">
+<!-- Report Card 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-lg shadow-sm border border-transparent hover:border-primary/10 transition-all">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-4">
+<span class="text-xs font-black text-on-surface-variant tracking-tighter">#1234</span>
+<h4 class="text-lg font-bold text-primary">山田太郎</h4>
+<span class="text-xs text-on-surface-variant font-medium">2026-03-10</span>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] px-2 py-0.5 rounded-sm font-bold uppercase">保留中</span>
+</div>
+<div class="flex items-center gap-2 text-error font-bold">
+<span class="material-symbols-outlined text-sm">flag</span>
+<span class="text-xs">3件</span>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="flex-1">
+<p class="text-[10px] text-on-surface-variant uppercase font-bold mb-1">報告者: ユーザーABC</p>
+<p class="text-sm text-secondary leading-relaxed line-clamp-2">
+                                    このユーザーは他の方に対しても不適切な発言を繰り返しており、コミュニティのガイドラインに著しく違反しています。特に昨日の投稿において、特定の個人を攻撃する内容が含まれており...
+                                </p>
+</div>
+<div class="flex gap-2 shrink-0">
+<button class="bg-surface-container-high hover:bg-primary hover:text-white px-4 py-2 rounded-md text-xs font-bold transition-all modal-trigger">詳細</button>
+<button class="bg-surface-container-high hover:bg-green-600 hover:text-white px-4 py-2 rounded-md text-xs font-bold transition-all">表示</button>
+<button class="bg-surface-container-high hover:bg-amber-600 hover:text-white px-4 py-2 rounded-md text-xs font-bold transition-all">非表示</button>
+<button class="bg-error-container text-on-error-container px-4 py-2 rounded-md text-xs font-bold hover:bg-error hover:text-white transition-all">削除</button>
+</div>
+</div>
+</div>
+<!-- Report Card 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-lg shadow-sm border border-transparent hover:border-primary/10 transition-all opacity-80">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-4">
+<span class="text-xs font-black text-on-surface-variant tracking-tighter">#1235</span>
+<h4 class="text-lg font-bold text-primary">佐藤花子</h4>
+<span class="text-xs text-on-surface-variant font-medium">2026-03-09</span>
+<span class="bg-outline-variant text-on-surface-variant text-[10px] px-2 py-0.5 rounded-sm font-bold uppercase">Under Review</span>
+</div>
+<div class="flex items-center gap-2 text-secondary font-bold">
+<span class="material-symbols-outlined text-sm">flag</span>
+<span class="text-xs">1件</span>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="flex-1">
+<p class="text-[10px] text-on-surface-variant uppercase font-bold mb-1">報告者: 匿名ユーザー</p>
+<p class="text-sm text-secondary leading-relaxed line-clamp-2">
+                                    規約に違反する画像の投稿が見受けられます。プロフィールのアイコン画像が著作権に抵触する可能性があるため、確認をお願いいたします。
+                                </p>
+</div>
+<div class="flex gap-2 shrink-0">
+<button class="bg-surface-container-high hover:bg-primary hover:text-white px-4 py-2 rounded-md text-xs font-bold transition-all modal-trigger">詳細</button>
+<button class="bg-surface-container-high hover:bg-green-600 hover:text-white px-4 py-2 rounded-md text-xs font-bold transition-all">表示</button>
+<button class="bg-surface-container-high hover:bg-amber-600 hover:text-white px-4 py-2 rounded-md text-xs font-bold transition-all">非表示</button>
+<button class="bg-error-container text-on-error-container px-4 py-2 rounded-md text-xs font-bold hover:bg-error hover:text-white transition-all">削除</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="flex justify-center items-center gap-2">
+<button class="w-8 h-8 flex items-center justify-center rounded-sm text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-sm">chevron_left</span>
+</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-sm bg-primary text-white font-bold text-xs">1</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-sm text-on-surface-variant hover:bg-surface-container-high font-bold text-xs transition-colors">2</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-sm text-on-surface-variant hover:bg-surface-container-high font-bold text-xs transition-colors">3</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-sm text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</button>
+</div>
+</div>
+</main>
+</div>
+<!-- Detailed Modal (Open State Demo) -->
+<div class="fixed inset-0 z-[100] flex items-center justify-center p-4 md:p-8 bg-on-surface/20 backdrop-blur-sm hidden" id="report-modal">
+<div class="bg-surface-container-lowest w-full max-w-4xl max-h-[95vh] md:max-h-[921px] overflow-hidden rounded-xl shadow-2xl flex flex-col">
+<div class="px-6 md:px-8 py-6 border-b border-outline-variant/15 flex justify-between items-center bg-surface-container-low">
+<div>
+<h2 class="text-xl md:text-2xl font-black text-primary tracking-tighter">報告詳細 #1234</h2>
+<p class="text-[10px] text-on-surface-variant font-bold uppercase tracking-widest mt-1">管理ケーススタディ</p>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors text-on-surface-variant" id="modal-close-icon">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="flex-1 overflow-y-auto p-6 md:p-8 no-scrollbar">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-8 mb-10">
+<div class="bg-surface-container-low p-4 rounded-sm">
+<p class="text-[10px] text-on-surface-variant font-bold uppercase mb-1">対象者</p>
+<p class="font-bold text-primary">山田太郎</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-sm">
+<p class="text-[10px] text-on-surface-variant font-bold uppercase mb-1">報告者</p>
+<p class="font-bold text-primary">ユーザーABC</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-sm">
+<p class="text-[10px] text-on-surface-variant font-bold uppercase mb-1">発生日</p>
+<p class="font-bold text-primary">2026-03-10</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-sm">
+<p class="text-[10px] text-on-surface-variant font-bold uppercase mb-1">ステータス</p>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] px-2 py-0.5 rounded-sm font-bold uppercase">保留中</span>
+</div>
+</div>
+<div class="mb-10">
+<h3 class="text-xs font-black uppercase text-on-surface-variant tracking-widest mb-4 flex items-center gap-2"><span class="w-1 h-4 bg-primary rounded-full"></span>報告内容</h3>
+<div class="bg-surface-container-low p-6 rounded-lg border-l-4 border-primary">
+<p class="text-on-surface leading-relaxed whitespace-pre-wrap">このユーザーは他の方に対しても不適切な発言を繰り返しており、コミュニティのガイドラインに著しく違反しています。特に昨日の投稿において、特定の個人を攻撃する内容が含まれており、非常に不快な思いをしました。早急な対応を望みます。過去数回にわたり同様の嫌がらせを報告していますが、改善が見られません。</p>
+</div>
+</div>
+<div class="mb-10">
+<h3 class="text-xs font-black uppercase text-on-surface-variant tracking-widest mb-4 flex items-center gap-2"><span class="w-1 h-4 bg-secondary rounded-full"></span>反論内容</h3>
+<div class="space-y-4">
+<div class="bg-surface-container-lowest border border-outline-variant/15 p-4 rounded-lg relative">
+<div class="flex justify-between mb-2">
+<span class="font-bold text-sm">山田太郎 (Target)</span>
+<span class="text-[10px] text-on-surface-variant">2026-03-11 10:45</span>
+</div>
+<p class="text-sm text-on-surface">事実無根です。当方の発言は議論の範囲内であり、特定の個人を攻撃する意図はありませんでした。文脈を無視した一方的な報告であると考えます。</p>
+</div>
+</div>
+</div>
+<div>
+<h3 class="text-xs font-black uppercase text-on-surface-variant tracking-widest mb-4 flex items-center gap-2"><span class="w-1 h-4 bg-error rounded-full"></span>通報詳細</h3>
+<div class="overflow-x-auto">
+<table class="w-full text-left text-sm min-w-[500px]">
+<thead class="bg-surface-container-low">
+<tr>
+<th class="p-3 text-[10px] font-bold uppercase">理由</th>
+<th class="p-3 text-[10px] font-bold uppercase">備考</th>
+<th class="p-3 text-[10px] font-bold uppercase">発生日</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10">
+<tr>
+<td class="p-3 font-bold text-error">嫌がらせ</td>
+<td class="p-3 text-secondary italic">"Direct personal insult in comments"</td>
+<td class="p-3 text-on-surface-variant">2026-03-10</td>
+</tr>
+<tr>
+<td class="p-3 font-bold text-on-surface">虚偽報告</td>
+<td class="p-3 text-secondary italic">"User claiming multiple accounts"</td>
+<td class="p-3 text-on-surface-variant">2026-03-09</td>
+</tr>
+<tr>
+<td class="p-3 font-bold text-on-surface">その他</td>
+<td class="p-3 text-secondary italic">"Spamming same comment multiple times"</td>
+<td class="p-3 text-on-surface-variant">2026-03-08</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<div class="px-8 py-6 bg-surface-container-low border-t border-outline-variant/15 flex gap-4 justify-center">
+<button class="bg-white border border-outline-variant/50 px-6 py-2 rounded-md text-xs font-bold hover:bg-surface-container-high transition-colors" id="modal-close-btn">閉じる</button>
+</div>
+</div>
+</div>
+<!-- Summary Rail -->
+<script>
+  const modal = document.getElementById('report-modal');
+  const openButtons = document.querySelectorAll('.modal-trigger');
+  const closeButtons = [document.getElementById('modal-close-icon'), document.getElementById('modal-close-btn')];
+
+  const openModal = () => {
+    modal.classList.remove('hidden');
+    document.body.style.overflow = 'hidden';
+  };
+
+  const closeModal = () => {
+    modal.classList.add('hidden');
+    document.body.style.overflow = '';
+  };
+
+  openButtons.forEach(btn => btn.addEventListener('click', openModal));
+  closeButtons.forEach(btn => btn?.addEventListener('click', closeModal));
+
+  // Close modal when clicking on the backdrop (the container itself)
+  modal.addEventListener('click', (e) => {
+    if (e.target === modal) {
+      closeModal();
+    }
+  });
+</script></body></html>

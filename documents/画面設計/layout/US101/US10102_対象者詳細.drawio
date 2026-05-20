@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+
+    <mxCell id="page-bg" value="" style="rounded=0;fillColor=#f2f4f7;strokeColor=none;" vertex="1" parent="1">
+      <mxGeometry x="60" y="40" width="1000" height="860" as="geometry" />
+    </mxCell>
+
+    <mxCell id="screen-id" value="US10102  対象者詳細" style="text;fontSize=13;fontStyle=1;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="70" y="48" width="300" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="header" value="ドタキャン共有アプリ" style="rounded=0;fillColor=#1565c0;strokeColor=none;fontColor=#ffffff;fontSize=15;fontStyle=1;align=left;" vertex="1" parent="1">
+      <mxGeometry x="60" y="40" width="1000" height="50" as="geometry" />
+    </mxCell>
+
+    <mxCell id="nav-mypage" value="マイページ" style="text;fontColor=#ffffff;fontSize=12;align=right;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="880" y="53" width="80" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="nav-logout" value="ログアウト" style="text;fontColor=#ffffff;fontSize=12;align=right;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="970" y="53" width="80" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="back-link" value="← 検索に戻る" style="text;fontColor=#1565c0;fontStyle=4;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="110" y="105" width="140" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="target-card" value="" style="rounded=1;arcSize=3;shadow=1;fillColor=#ffffff;strokeColor=#d0d0d0;" vertex="1" parent="1">
+      <mxGeometry x="110" y="138" width="840" height="90" as="geometry" />
+    </mxCell>
+
+    <mxCell id="target-name" value="山田太郎（@yamada_music / Twitter）" style="text;fontSize=16;fontStyle=1;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="130" y="150" width="500" height="24" as="geometry" />
+    </mxCell>
+
+    <mxCell id="target-badge" value="累計ドタキャン: 5件" style="rounded=1;arcSize=20;fillColor=#e53935;strokeColor=#c62828;fontColor=#ffffff;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+      <mxGeometry x="810" y="150" width="120" height="30" as="geometry" />
+    </mxCell>
+
+    <mxCell id="target-detail" value="活動地域: 東京　担当楽器: ギター" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="130" y="184" width="400" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="btn-report-post" value="この対象者への報告を投稿する" style="rounded=1;arcSize=50;fillColor=#1565c0;strokeColor=#0d47a1;fontColor=#ffffff;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+      <mxGeometry x="110" y="246" width="260" height="38" as="geometry" />
+    </mxCell>
+
+    <mxCell id="section-label" value="報告一覧" style="text;fontSize=14;fontStyle=1;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="110" y="304" width="200" height="24" as="geometry" />
+    </mxCell>
+
+    <mxCell id="report-card-1" value="" style="rounded=1;arcSize=3;fillColor=#ffffff;strokeColor=#d0d0d0;" vertex="1" parent="1">
+      <mxGeometry x="110" y="338" width="840" height="130" as="geometry" />
+    </mxCell>
+
+    <mxCell id="rpt1-date" value="2026-03-10　3時間前に連絡あり" style="text;fontSize=13;fontStyle=1;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="130" y="350" width="400" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="rpt1-status" value="公開" style="rounded=1;arcSize=20;fillColor=#e8f5e9;strokeColor=#81c784;fontColor=#2e7d32;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="820" y="350" width="50" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="rpt1-detail" value="リハーサル当日に「体調不良」とメッセージのみ。前日まで連絡なし。" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="130" y="378" width="580" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="rpt1-reporter" value="報告者: 匿名" style="text;fontSize=11;align=left;fontColor=#757575;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="130" y="406" width="200" height="20" as="geometry" />
+    </mxCell>
+
+    <mxCell id="btn-flag-1" value="通報" style="rounded=1;arcSize=20;fillColor=#ffffff;strokeColor=#e0e0e0;fontColor=#757575;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="880" y="378" width="50" height="30" as="geometry" />
+    </mxCell>
+
+    <mxCell id="rpt1-rebuttal" value="反論: （なし）" style="text;fontSize=11;align=left;fontColor=#9e9e9e;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="130" y="432" width="200" height="20" as="geometry" />
+    </mxCell>
+
+    <mxCell id="btn-rebuttal-1" value="反論する" style="rounded=1;arcSize=20;fillColor=#ffffff;strokeColor=#1565c0;fontColor=#1565c0;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="820" y="428" width="80" height="28" as="geometry" />
+    </mxCell>
+
+    <mxCell id="report-card-2" value="" style="rounded=1;arcSize=3;fillColor=#ffffff;strokeColor=#d0d0d0;" vertex="1" parent="1">
+      <mxGeometry x="110" y="480" width="840" height="110" as="geometry" />
+    </mxCell>
+
+    <mxCell id="rpt2-date" value="2026-01-15　連絡なし" style="text;fontSize=13;fontStyle=1;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="130" y="492" width="300" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="rpt2-status" value="公開" style="rounded=1;arcSize=20;fillColor=#e8f5e9;strokeColor=#81c784;fontColor=#2e7d32;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="820" y="492" width="50" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="rpt2-detail" value="本番2時間前にLINEをブロックされた。" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="130" y="520" width="500" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="rpt2-rebuttal" value="反論: その日は体調が悪く…（本人コメント）" style="text;fontSize=11;align=left;fontColor=#1565c0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="130" y="548" width="400" height="20" as="geometry" />
+    </mxCell>
+
+    <mxCell id="btn-flag-2" value="通報" style="rounded=1;arcSize=20;fillColor=#ffffff;strokeColor=#e0e0e0;fontColor=#757575;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="880" y="518" width="50" height="30" as="geometry" />
+    </mxCell>
+
+    <mxCell id="modal-rebuttal" value="【反論投稿モーダル】&#xa;反論内容 *（最大1000文字）&#xa;[テキストエリア]&#xa;[投稿する]  [キャンセル]" style="rounded=1;arcSize=3;fillColor=#fffde7;strokeColor=#f9a825;fontSize=12;align=left;strokeDashArray=8 4;" vertex="1" parent="1">
+      <mxGeometry x="110" y="614" width="390" height="110" as="geometry" />
+    </mxCell>
+
+    <mxCell id="modal-flag" value="【通報確認モーダル】&#xa;通報理由 *  ○虚偽  ○嫌がらせ  ○その他&#xa;補足（任意）[テキスト入力]&#xa;[通報する]  [キャンセル]" style="rounded=1;arcSize=3;fillColor=#fffde7;strokeColor=#f9a825;fontSize=12;align=left;strokeDashArray=8 4;" vertex="1" parent="1">
+      <mxGeometry x="560" y="614" width="390" height="110" as="geometry" />
+    </mxCell>
+
+    <mxCell id="anno-post" value="報告を投稿する → 報告投稿フォーム（US10103）" style="rounded=1;fillColor=#e8f5e9;strokeColor=#81c784;fontColor=#2e7d32;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="110" y="745" width="280" height="36" as="geometry" />
+    </mxCell>
+
+    <mxCell id="anno-back" value="検索に戻る → ホーム（US10101）" style="rounded=1;fillColor=#e8f5e9;strokeColor=#81c784;fontColor=#2e7d32;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="420" y="745" width="240" height="36" as="geometry" />
+    </mxCell>
+
+  </root>
+</mxGraphModel>

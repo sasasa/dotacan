@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+
+    <mxCell id="page-bg" value="" style="rounded=0;fillColor=#f2f4f7;strokeColor=none;" vertex="1" parent="1">
+      <mxGeometry x="80" y="40" width="860" height="520" as="geometry" />
+    </mxCell>
+
+    <mxCell id="screen-id" value="US10105  退会確認" style="text;fontSize=13;fontStyle=1;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="90" y="48" width="260" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="card" value="" style="rounded=1;arcSize=3;shadow=1;fillColor=#ffffff;strokeColor=#d0d0d0;" vertex="1" parent="1">
+      <mxGeometry x="300" y="80" width="400" height="390" as="geometry" />
+    </mxCell>
+
+    <mxCell id="title" value="退会の確認" style="text;fontSize=22;fontStyle=1;align=center;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="300" y="100" width="400" height="34" as="geometry" />
+    </mxCell>
+
+    <mxCell id="divider" value="" style="line;strokeColor=#eeeeee;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="300" y="142" width="400" height="2" as="geometry" />
+    </mxCell>
+
+    <mxCell id="warn-box" value="アカウントを削除してよろしいですか？&#xa;&#xa;以下の内容が削除・無効化されます：&#xa;・ アカウント情報&#xa;・ 投稿した報告（非表示になります）&#xa;&#xa;この操作は取り消せません。" style="rounded=1;arcSize=3;fillColor=#fff3e0;strokeColor=#ffb74d;fontSize=12;align=left;" vertex="1" parent="1">
+      <mxGeometry x="325" y="159" width="350" height="110" as="geometry" />
+    </mxCell>
+
+    <mxCell id="label-pw" value="確認のため現在のパスワードを入力 *" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="325" y="283" width="350" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="input-pw" value="••••••••" style="rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#bdbdbd;fontSize=12;fontColor=#9e9e9e;" vertex="1" parent="1">
+      <mxGeometry x="325" y="305" width="350" height="38" as="geometry" />
+    </mxCell>
+
+    <mxCell id="error-area" value="※ パスワードが正しくありません" style="rounded=0;fillColor=#fff3f3;strokeColor=#ef9a9a;fontColor=#e53935;fontSize=11;align=left;" vertex="1" parent="1">
+      <mxGeometry x="325" y="357" width="350" height="30" as="geometry" />
+    </mxCell>
+
+    <mxCell id="btn-withdraw" value="退会する" style="rounded=1;arcSize=50;fillColor=#c62828;strokeColor=#b71c1c;fontColor=#ffffff;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+      <mxGeometry x="325" y="395" width="160" height="46" as="geometry" />
+    </mxCell>
+
+    <mxCell id="btn-cancel" value="キャンセル" style="rounded=1;arcSize=50;fillColor=#f5f5f5;strokeColor=#bdbdbd;fontColor=#424242;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+      <mxGeometry x="515" y="395" width="160" height="46" as="geometry" />
+    </mxCell>
+
+    <mxCell id="anno-withdraw" value="退会成功 → ログイン（AU10101）" style="rounded=1;fillColor=#e8f5e9;strokeColor=#81c784;fontColor=#2e7d32;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="760" y="395" width="210" height="46" as="geometry" />
+    </mxCell>
+
+    <mxCell id="arrow-withdraw" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=open;endFill=0;" edge="1" source="btn-withdraw" target="anno-withdraw" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <mxCell id="anno-cancel" value="キャンセル → マイページ（US10104）" style="rounded=1;fillColor=#e8f5e9;strokeColor=#81c784;fontColor=#2e7d32;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="760" y="449" width="210" height="36" as="geometry" />
+    </mxCell>
+
+    <mxCell id="arrow-cancel" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=open;endFill=0;" edge="1" source="btn-cancel" target="anno-cancel" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+  </root>
+</mxGraphModel>

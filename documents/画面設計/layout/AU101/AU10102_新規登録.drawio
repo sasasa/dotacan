@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+
+    <mxCell id="page-bg" value="" style="rounded=0;fillColor=#f2f4f7;strokeColor=none;" vertex="1" parent="1">
+      <mxGeometry x="80" y="40" width="860" height="640" as="geometry" />
+    </mxCell>
+
+    <mxCell id="screen-id" value="AU10102  新規登録" style="text;fontSize=13;fontStyle=1;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="90" y="48" width="260" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="card" value="" style="rounded=1;arcSize=3;shadow=1;fillColor=#ffffff;strokeColor=#d0d0d0;" vertex="1" parent="1">
+      <mxGeometry x="330" y="60" width="340" height="540" as="geometry" />
+    </mxCell>
+
+    <mxCell id="title" value="新規アカウント登録" style="text;fontSize=22;fontStyle=1;align=center;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="330" y="80" width="340" height="34" as="geometry" />
+    </mxCell>
+
+    <mxCell id="divider" value="" style="line;strokeColor=#eeeeee;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="330" y="122" width="340" height="2" as="geometry" />
+    </mxCell>
+
+    <mxCell id="label-name" value="表示名 *" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="360" y="139" width="280" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="input-name" value="" style="rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#bdbdbd;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="360" y="161" width="280" height="38" as="geometry" />
+    </mxCell>
+
+    <mxCell id="label-email" value="メールアドレス *" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="360" y="213" width="280" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="input-email" value="" style="rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#bdbdbd;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="360" y="235" width="280" height="38" as="geometry" />
+    </mxCell>
+
+    <mxCell id="label-pw" value="パスワード *（8文字以上）" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="360" y="287" width="280" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="input-pw" value="••••••••" style="rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#bdbdbd;fontSize=12;fontColor=#9e9e9e;" vertex="1" parent="1">
+      <mxGeometry x="360" y="309" width="280" height="38" as="geometry" />
+    </mxCell>
+
+    <mxCell id="label-pw2" value="パスワード（確認） *" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="360" y="361" width="280" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="input-pw2" value="••••••••" style="rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#bdbdbd;fontSize=12;fontColor=#9e9e9e;" vertex="1" parent="1">
+      <mxGeometry x="360" y="383" width="280" height="38" as="geometry" />
+    </mxCell>
+
+    <mxCell id="check-agree" value="□  利用規約に同意する *" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="360" y="435" width="280" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="error-area" value="※ 入力内容に誤りがあります" style="rounded=0;fillColor=#fff3f3;strokeColor=#ef9a9a;fontColor=#e53935;fontSize=11;align=left;" vertex="1" parent="1">
+      <mxGeometry x="360" y="467" width="280" height="30" as="geometry" />
+    </mxCell>
+
+    <mxCell id="btn-register" value="登録する" style="rounded=1;arcSize=50;fillColor=#1565c0;strokeColor=#0d47a1;fontColor=#ffffff;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+      <mxGeometry x="360" y="505" width="280" height="46" as="geometry" />
+    </mxCell>
+
+    <mxCell id="link-login" value="すでにアカウントをお持ちの方 → ログイン" style="text;fontColor=#1565c0;align=center;fontStyle=4;strokeColor=none;fillColor=none;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="360" y="559" width="280" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="anno-register" value="登録成功 → メール認証完了（AU10103）" style="rounded=1;fillColor=#e8f5e9;strokeColor=#81c784;fontColor=#2e7d32;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="720" y="505" width="210" height="46" as="geometry" />
+    </mxCell>
+
+    <mxCell id="arrow-register" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=open;endFill=0;" edge="1" source="btn-register" target="anno-register" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <mxCell id="anno-login" value="→ ログイン（AU10101）" style="rounded=1;fillColor=#e8f5e9;strokeColor=#81c784;fontColor=#2e7d32;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="720" y="559" width="210" height="26" as="geometry" />
+    </mxCell>
+
+    <mxCell id="arrow-login" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=open;endFill=0;" edge="1" source="link-login" target="anno-login" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+  </root>
+</mxGraphModel>

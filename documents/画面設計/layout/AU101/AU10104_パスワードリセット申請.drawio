@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+
+    <mxCell id="page-bg" value="" style="rounded=0;fillColor=#f2f4f7;strokeColor=none;" vertex="1" parent="1">
+      <mxGeometry x="80" y="40" width="860" height="500" as="geometry" />
+    </mxCell>
+
+    <mxCell id="screen-id" value="AU10104  パスワードリセット申請" style="text;fontSize=13;fontStyle=1;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="90" y="48" width="340" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="card" value="" style="rounded=1;arcSize=3;shadow=1;fillColor=#ffffff;strokeColor=#d0d0d0;" vertex="1" parent="1">
+      <mxGeometry x="310" y="80" width="380" height="340" as="geometry" />
+    </mxCell>
+
+    <mxCell id="title" value="パスワードのリセット" style="text;fontSize=22;fontStyle=1;align=center;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="310" y="100" width="380" height="34" as="geometry" />
+    </mxCell>
+
+    <mxCell id="divider" value="" style="line;strokeColor=#eeeeee;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="310" y="142" width="380" height="2" as="geometry" />
+    </mxCell>
+
+    <mxCell id="desc" value="ご登録のメールアドレスを入力すると、パスワード再設定用のリンクをお送りします。" style="text;fontSize=12;align=center;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+      <mxGeometry x="340" y="157" width="320" height="40" as="geometry" />
+    </mxCell>
+
+    <mxCell id="label-email" value="メールアドレス *" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="340" y="207" width="320" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="input-email" value="" style="rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#bdbdbd;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="340" y="229" width="320" height="38" as="geometry" />
+    </mxCell>
+
+    <mxCell id="error-area" value="※ 入力内容を確認してください" style="rounded=0;fillColor=#fff3f3;strokeColor=#ef9a9a;fontColor=#e53935;fontSize=11;align=left;" vertex="1" parent="1">
+      <mxGeometry x="340" y="281" width="320" height="30" as="geometry" />
+    </mxCell>
+
+    <mxCell id="btn-send" value="パスワードリセットリンクを送信" style="rounded=1;arcSize=50;fillColor=#1565c0;strokeColor=#0d47a1;fontColor=#ffffff;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+      <mxGeometry x="340" y="319" width="320" height="46" as="geometry" />
+    </mxCell>
+
+    <mxCell id="link-back" value="← ログインに戻る" style="text;fontColor=#1565c0;align=center;fontStyle=4;strokeColor=none;fillColor=none;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="340" y="373" width="320" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="anno-send" value="送信成功 → 同画面（完了メッセージ表示）" style="rounded=1;fillColor=#e8f5e9;strokeColor=#81c784;fontColor=#2e7d32;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="740" y="319" width="210" height="46" as="geometry" />
+    </mxCell>
+
+    <mxCell id="arrow-send" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=open;endFill=0;" edge="1" source="btn-send" target="anno-send" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <mxCell id="anno-back" value="→ ログイン（AU10101）" style="rounded=1;fillColor=#e8f5e9;strokeColor=#81c784;fontColor=#2e7d32;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="740" y="373" width="210" height="26" as="geometry" />
+    </mxCell>
+
+    <mxCell id="arrow-back" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=open;endFill=0;" edge="1" source="link-back" target="anno-back" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+  </root>
+</mxGraphModel>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+
+    <mxCell id="page-bg" value="" style="rounded=0;fillColor=#f2f4f7;strokeColor=none;" vertex="1" parent="1">
+      <mxGeometry x="60" y="40" width="1000" height="720" as="geometry" />
+    </mxCell>
+
+    <mxCell id="screen-id" value="US10101  ホーム（検索）" style="text;fontSize=13;fontStyle=1;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="70" y="48" width="300" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="header" value="ドタキャン共有アプリ" style="rounded=0;fillColor=#1565c0;strokeColor=none;fontColor=#ffffff;fontSize=15;fontStyle=1;align=left;" vertex="1" parent="1">
+      <mxGeometry x="60" y="40" width="1000" height="50" as="geometry" />
+    </mxCell>
+
+    <mxCell id="nav-mypage" value="マイページ" style="text;fontColor=#ffffff;fontSize=12;align=right;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="880" y="53" width="80" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="nav-logout" value="ログアウト" style="text;fontColor=#ffffff;fontSize=12;align=right;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="970" y="53" width="80" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="search-card" value="" style="rounded=1;arcSize=3;shadow=1;fillColor=#ffffff;strokeColor=#d0d0d0;" vertex="1" parent="1">
+      <mxGeometry x="110" y="110" width="840" height="130" as="geometry" />
+    </mxCell>
+
+    <mxCell id="label-keyword" value="対象者名またはSNSアカウントで検索" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="135" y="123" width="340" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="input-keyword" value="" style="rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#bdbdbd;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="135" y="145" width="460" height="38" as="geometry" />
+    </mxCell>
+
+    <mxCell id="label-sort" value="ソート順" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="610" y="123" width="100" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="select-sort" value="報告件数（多い順） ▼" style="rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#bdbdbd;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="610" y="145" width="200" height="38" as="geometry" />
+    </mxCell>
+
+    <mxCell id="btn-search" value="検索" style="rounded=1;arcSize=50;fillColor=#1565c0;strokeColor=#0d47a1;fontColor=#ffffff;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+      <mxGeometry x="825" y="145" width="100" height="38" as="geometry" />
+    </mxCell>
+
+    <mxCell id="results-header" value="検索結果（XX件）" style="text;fontSize=13;fontStyle=1;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="110" y="258" width="300" height="26" as="geometry" />
+    </mxCell>
+
+    <mxCell id="btn-new-report" value="報告を投稿する" style="rounded=1;arcSize=50;fillColor=#1565c0;strokeColor=#0d47a1;fontColor=#ffffff;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+      <mxGeometry x="810" y="255" width="140" height="34" as="geometry" />
+    </mxCell>
+
+    <mxCell id="result-card-1" value="" style="rounded=1;arcSize=3;fillColor=#ffffff;strokeColor=#d0d0d0;" vertex="1" parent="1">
+      <mxGeometry x="110" y="296" width="840" height="74" as="geometry" />
+    </mxCell>
+
+    <mxCell id="result-1-name" value="山田太郎（@yamada_music / Twitter）" style="text;fontSize=13;fontStyle=1;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="130" y="306" width="420" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="result-1-count" value="報告 5件" style="rounded=1;arcSize=20;fillColor=#e53935;strokeColor=#c62828;fontColor=#ffffff;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+      <mxGeometry x="860" y="306" width="70" height="26" as="geometry" />
+    </mxCell>
+
+    <mxCell id="result-1-detail" value="活動地域: 東京　担当楽器: ギター　最終報告: 2026-03-10" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="130" y="334" width="500" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="result-card-2" value="" style="rounded=1;arcSize=3;fillColor=#ffffff;strokeColor=#d0d0d0;" vertex="1" parent="1">
+      <mxGeometry x="110" y="382" width="840" height="74" as="geometry" />
+    </mxCell>
+
+    <mxCell id="result-2-name" value="鈴木花子（@hana_drum / Instagram）" style="text;fontSize=13;fontStyle=1;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="130" y="392" width="420" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="result-2-count" value="報告 2件" style="rounded=1;arcSize=20;fillColor=#e53935;strokeColor=#c62828;fontColor=#ffffff;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+      <mxGeometry x="860" y="392" width="70" height="26" as="geometry" />
+    </mxCell>
+
+    <mxCell id="result-2-detail" value="活動地域: 大阪　担当楽器: ドラム　最終報告: 2026-02-20" style="text;fontSize=12;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="130" y="420" width="500" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="zero-results" value="" style="rounded=1;arcSize=3;fillColor=#fff8e1;strokeColor=#ffe082;" vertex="1" parent="1">
+      <mxGeometry x="110" y="472" width="840" height="80" as="geometry" />
+    </mxCell>
+
+    <mxCell id="zero-msg" value="「○○」に一致する対象者は見つかりませんでした。" style="text;fontSize=13;align=left;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+      <mxGeometry x="130" y="484" width="460" height="22" as="geometry" />
+    </mxCell>
+
+    <mxCell id="btn-new-target" value="この対象者を新規登録して報告する" style="rounded=1;arcSize=50;fillColor=#f57c00;strokeColor=#e65100;fontColor=#ffffff;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+      <mxGeometry x="130" y="514" width="280" height="30" as="geometry" />
+    </mxCell>
+
+    <mxCell id="anno-card" value="対象者カードクリック → 対象者詳細（US10102）" style="rounded=1;fillColor=#e8f5e9;strokeColor=#81c784;fontColor=#2e7d32;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="110" y="618" width="280" height="36" as="geometry" />
+    </mxCell>
+
+    <mxCell id="anno-post" value="報告を投稿する → 報告投稿フォーム（US10103）" style="rounded=1;fillColor=#e8f5e9;strokeColor=#81c784;fontColor=#2e7d32;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="410" y="618" width="280" height="36" as="geometry" />
+    </mxCell>
+
+    <mxCell id="anno-new-target" value="新規登録して報告する → 報告投稿フォーム（US10103）" style="rounded=1;fillColor=#e8f5e9;strokeColor=#81c784;fontColor=#2e7d32;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="710" y="618" width="280" height="36" as="geometry" />
+    </mxCell>
+
+  </root>
+</mxGraphModel>
